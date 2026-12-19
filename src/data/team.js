@@ -12,17 +12,6 @@ export const teamMembers = [
   },
 
   {
-    id: 'hariharan',
-    name: "Hariharan",
-    role: "HR Executive",
-    department: "APAC Recruitment & Advisory",
-    image: "/images/team/hariharan.webp",
-    imagePosition: "center 18%",
-    highlights: ["Ex-Cognizant Lead", "APAC Recruitment", "Workday Certified"],
-    bio: "Hariharan is an HR Executive with 4.5+ years in Talent Acquisition, including leading APAC recruitment across Singapore, India, and the Middle East at Cognizant. He is also Workday CHire certified.",
-    linkedin: "https://www.linkedin.com/in/hariharan-j-446b87187"
-  },
-  {
     id: 'lavanya-achuthamani',
     name: "Lavanya Achuthamani",
     role: "HR Executive",

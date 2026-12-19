@@ -97,8 +97,8 @@ const GSAPTeamShowcase = () => {
           </p>
         </div>
 
-        {/* 4 Team Member Cards Layout: Responsive 1/2/4 Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-y-16 gap-x-6 max-w-7xl mx-auto">
+        {/* Team Member Cards Layout: Responsive 1/2/3 Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-y-16 gap-x-6 max-w-5xl mx-auto">
           {teamMembers.map((member, index) => (
             <FounderCard key={member.id} member={member} index={index} />
           ))}
